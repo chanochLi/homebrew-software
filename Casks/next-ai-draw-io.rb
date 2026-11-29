@@ -1,8 +1,8 @@
 cask "next-ai-draw-io" do
   arch arm: "arm64"
 
-  version "0.5.1"
-  sha256 arm: "050213bc49893d542bf077312aa2f987cb72a7d5a5290727aa62157947fb47de"
+  version "0.5.2"
+  sha256 arm: "a17b14a9f789f7b08875a5e4007a74a814559acaf7f3c66d28df2896f4e5a3a6"
 
   url "https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v#{version}/Next-AI-Draw.io-#{version}-arm64.dmg",
       verified: "github.com/DayuanJiang/next-ai-draw-io/"

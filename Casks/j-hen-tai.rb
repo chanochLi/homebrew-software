@@ -1,6 +1,6 @@
 cask "j-hen-tai" do
-  version "8.0.18"
-  sha256 "868b4b21733f95518dcc46e6f51a20f7309964e574d2033b6a6493087192690a"
+  version "8.0.18+348"
+  sha256 "4312845d111873bf02ae9e545f083251953dbb618519faa48766836df7fd82f4"
 
   url "https://github.com/jiangtian616/JHenTai/releases/download/v#{version}/JHenTai-#{version}.dmg",
       verified: "github.com/jiangtian616/JHenTai/"
